@@ -22,7 +22,7 @@ export default function HomePage() {
           </Link>
         </div>
       </div>
-      <img src="/images/hero-gpu.png" alt="Placa de vídeo com duas ventoinhas" className="h-full min-h-64 w-full object-cover lg:h-118" />
+      <img src="/images/Gemini_Generated_Image_aa4923e773a8634c.jpeg" alt="Placa de vídeo com duas ventoinhas" className="h-full min-h-64 w-full object-cover lg:h-118" />
     </section>
   )
 }
