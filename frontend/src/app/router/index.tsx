@@ -3,6 +3,7 @@ import MainLayout from '../../components/layout/MainLayout'
 import HomePage from '../../features/home/pages/HomePage.tsx'
 import ProductListPage from '../../features/products/pages/ProductListPage'
 import ProductDetailsPage from '../../features/products/pages/ProductDetailsPage'
+import CartPage from '../../features/cart/pages/CartPage'
 
 export const router = createBrowserRouter([
   {
@@ -11,7 +12,7 @@ export const router = createBrowserRouter([
       { path: '/', element: <HomePage /> },
       { path: '/produtos', element: <ProductListPage /> },
       { path: '/produtos/:slug', element: <ProductDetailsPage /> },
-      { path: '/carrinho', element: <h1>Carrinho</h1> },
+      { path: '/carrinho', element: <CartPage /> },
     ],
   },
 ])
