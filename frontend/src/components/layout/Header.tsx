@@ -1,18 +1,48 @@
-import { Link, NavLink } from 'react-router'
-
-const linkClass = ({ isActive }: { isActive: boolean }) =>
-  isActive ? 'text-primary' : 'text-muted hover:text-foreground'
+import type { SubmitEvent } from 'react'
+import { Link, useNavigate } from 'react-router'
+import { Search, ShoppingBag, User } from 'lucide-react'
+import { useCart } from '../../features/cart/CartContext'
 
 export default function Header() {
+  const navigate = useNavigate()
+  const { items } = useCart()
+  const count = items.reduce((sum, item) => sum + item.quantity, 0)
+
+  function handleSearch(event: SubmitEvent<HTMLFormElement>) {
+    event.preventDefault()
+    const term = String(new FormData(event.currentTarget).get('busca'))
+    navigate(`/produtos?busca=${encodeURIComponent(term)}`)
+  }
+
   return (
-    <header className="bg-surface">
-      <div className="mx-auto flex max-w-6xl items-center justify-between p-4">
-        <Link to="/" className="text-xl font-bold text-primary">NEXBYTE</Link>
-        <nav className="flex gap-4">
-          <NavLink to="/" className={linkClass}>Início</NavLink>
-          <NavLink to="/produtos" className={linkClass}>Produtos</NavLink>
-          <NavLink to="/carrinho" className={linkClass}>Carrinho</NavLink>
+    <header className="border-b border-line">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4">
+        <Link to="/" className="flex items-center gap-3 font-title text-2xl font-bold">
+          <span className="grid size-10 place-items-center rounded-lg bg-primary text-base text-background">NB</span>
+          NEXBYTE
+        </Link>
+
+        <nav className="flex gap-7 text-sm font-medium text-muted">
+          <Link to="/produtos" className="hover:text-foreground">Produtos</Link>
+          <Link to="/categorias/hardware" className="hover:text-foreground">Hardware</Link>
+          <Link to="/categorias/perifericos" className="hover:text-foreground">Periféricos</Link>
+          <Link to="/ofertas" className="text-primary">Ofertas</Link>
         </nav>
+
+        <form onSubmit={handleSearch} className="flex w-full items-center gap-3 rounded-lg border border-line bg-surface/50 px-4 py-2.5 lg:w-72">
+          <Search className="size-4 text-muted" />
+          <input name="busca" aria-label="Buscar produtos" placeholder="Buscar produtos..." className="w-full bg-transparent text-sm outline-none" />
+        </form>
+
+        <div className="flex gap-6 text-sm font-medium">
+          <Link to="/login" className="flex items-center gap-2">
+            <User className="size-5" /> Conta
+          </Link>
+          <Link to="/carrinho" className="flex items-center gap-2">
+            <ShoppingBag className="size-5" /> Carrinho
+            <span className="grid size-5 place-items-center rounded-full bg-primary text-xs font-bold text-background">{count}</span>
+          </Link>
+        </div>
       </div>
     </header>
   )

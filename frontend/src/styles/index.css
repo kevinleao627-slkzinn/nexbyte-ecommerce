@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -6,8 +7,11 @@
   --color-primary: #22C55E;
   --color-foreground: #F5F7F5;
   --color-muted: #A7B4AA;
+  --color-line: #223027;
+  --font-sans: 'Inter', sans-serif;
+  --font-title: 'Sora', sans-serif;
 }
 
 body {
-  @apply bg-background text-foreground;
+  @apply bg-background text-foreground font-sans;
 }

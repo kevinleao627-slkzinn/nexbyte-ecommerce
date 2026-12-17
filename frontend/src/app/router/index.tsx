@@ -13,6 +13,9 @@ export const router = createBrowserRouter([
       { path: '/produtos', element: <ProductListPage /> },
       { path: '/produtos/:slug', element: <ProductDetailsPage /> },
       { path: '/carrinho', element: <CartPage /> },
+      { path: '/categorias/:slug', element: <h1>Categoria</h1> },
+      { path: '/ofertas', element: <h1>Ofertas</h1> },
+      { path: '/login', element: <h1>Login</h1> },
     ],
   },
 ])
