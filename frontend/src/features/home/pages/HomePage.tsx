@@ -4,12 +4,12 @@ import ProductCard from '../../../components/product/ProductCard'
 import { products } from '../../products/mocks'
 
 const categories = [
-  { slug: 'placas-de-video', name: 'Placas de vídeo' },
-  { slug: 'hardware', name: 'Hardware' },
-  { slug: 'perifericos', name: 'Periféricos' },
-  { slug: 'armazenamento', name: 'Armazenamento' },
-  { slug: 'audio', name: 'Áudio' },
-  { slug: 'monitores', name: 'Monitores' },
+  { slug: 'placas-de-video', name: 'Placas de vídeo', image: '/images/categories/Categ-Placa.jpeg' },
+  { slug: 'hardware', name: 'Hardware', image: '/images/categories/Categ-Hardware.jpeg' },
+  { slug: 'perifericos', name: 'Periféricos', image: '/images/categories/Categ-perifericos.jpeg' },
+  { slug: 'armazenamento', name: 'Armazenamento', image: '/images/categories/Categ-Armzaenmento.jpeg' },
+  { slug: 'audio', name: 'Áudio', image: '/images/categories/Categ-Audio.jpeg' },
+  { slug: 'monitores', name: 'Monitores', image: '/images/categories/Categ-Monitores.jpeg' },
 ]
 
 export default function HomePage() {
@@ -43,16 +43,24 @@ export default function HomePage() {
 
         <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {categories.map((category, index) => (
-            <Link
+          <Link
               key={category.slug}
               to={`/categorias/${category.slug}`}
-              className="notch group flex h-32 flex-col justify-between bg-surface p-5 transition-colors hover:bg-primary hover:text-background"
+              className="notch group relative flex h-32 flex-col justify-between overflow-hidden bg-surface p-5 transition-colors hover:bg-[#1b261f]"
             >
-              <span className="font-mono text-xs text-muted group-hover:text-background">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              <span className="font-title text-lg font-semibold">{category.name}</span>
-            </Link>
+            <img
+              src={category.image}
+              alt=""
+              aria-hidden="true"
+              className="pointer-events-none absolute -bottom-2 -right-2 h-32 w-auto opacity-60 mix-blend-screen transition duration-300 group-hover:scale-105 group-hover:opacity-100"
+            />
+            <span className="relative font-mono text-xs text-muted">
+              {String(index + 1).padStart(2, '0')}
+            </span>
+            <span className="relative font-title text-lg font-semibold transition-colors group-hover:text-primary">
+              {category.name}
+            </span>
+          </Link>
           ))}
         </div>
       </section>
