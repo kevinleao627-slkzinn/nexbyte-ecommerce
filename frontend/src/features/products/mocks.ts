@@ -1,7 +1,28 @@
 import type { Product } from '../../types/product'
 
 export const products: Product[] = [
-  { id: 1, slug: 'mouse-gamer', name: 'Mouse Gamer', category: 'Mouses', price: 129.9, description: 'Mouse gamer com sensor óptico de alta precisão.' },
-  { id: 2, slug: 'teclado-mecanico', name: 'Teclado Mecânico', category: 'Teclados', price: 299.9, description: 'Teclado mecânico com switches de alta qualidade.' },
-  { id: 3, slug: 'headset-usb', name: 'Headset USB', category: 'Áudio', price: 189.9, description: 'Headset USB com som estéreo de alta qualidade.' },
+  {
+    id: 1, slug: 'placa-de-video-rtx', sku: 'NB-GPU-0001', name: 'Placa de Vídeo RTX',
+    category: 'Placas de vídeo', price: 3499.9, oldPrice: 3899.9,
+    specs: ['12GB', 'GDDR6', 'Dual Fan'],
+    description: 'Placa de vídeo com duas ventoinhas para jogos em alta performance.',
+  },
+  {
+    id: 2, slug: 'teclado-mecanico', sku: 'NB-KEY-0002', name: 'Teclado Mecânico 60%',
+    category: 'Periféricos', price: 299.9, oldPrice: 349.9,
+    specs: ['60%', 'Switch Red', 'RGB'],
+    description: 'Teclado mecânico compacto com iluminação.',
+  },
+  {
+    id: 3, slug: 'ssd-nvme-1tb', sku: 'NB-SSD-0003', name: 'SSD NVMe 1TB',
+    category: 'Armazenamento', price: 349.9, oldPrice: 399.9,
+    specs: ['1TB', 'NVMe', 'M.2'],
+    description: 'SSD NVMe de alta velocidade para o seu setup.',
+  },
+  {
+    id: 4, slug: 'headset-gamer', sku: 'NB-AUD-0004', name: 'Headset Gamer Sem Fio',
+    category: 'Áudio', price: 499.9, oldPrice: 599.9,
+    specs: ['Wireless', 'Microfone', '7.1'],
+    description: 'Headset sem fio com microfone e som surround.',
+  },
 ]

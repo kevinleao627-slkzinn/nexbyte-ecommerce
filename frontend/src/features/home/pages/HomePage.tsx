@@ -1,5 +1,7 @@
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
+import ProductCard from '../../../components/product/ProductCard'
+import { products } from '../../products/mocks'
 
 const categories = [
   { slug: 'placas-de-video', name: 'Placas de vídeo' },
@@ -32,7 +34,7 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-        <img src="/images/Gemini_Generated_Image_aa4923e773a8634c.jpeg" alt="Placa de vídeo com duas ventoinhas" className="h-full min-h-64 w-full object-cover lg:h-118" />
+        <img src="/images/hero-gpu.png" alt="Placa de vídeo com duas ventoinhas" className="h-full min-h-64 w-full object-cover lg:h-118" />
       </section>
 
       <section className="mt-14">
@@ -51,6 +53,24 @@ export default function HomePage() {
               </span>
               <span className="font-title text-lg font-semibold">{category.name}</span>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-14">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <p className="font-mono text-xs tracking-widest text-primary">// 02 — DESTAQUES</p>
+            <h2 className="mt-2 font-title text-3xl font-bold">Escolhas NEXBYTE</h2>
+          </div>
+          <Link to="/produtos" className="flex items-center gap-2 text-sm font-semibold text-primary">
+            Ver todos <ArrowRight className="size-4" />
+          </Link>
+        </div>
+
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {products.slice(0, 4).map((product) => (
+            <ProductCard key={product.id} product={product} />
           ))}
         </div>
       </section>
