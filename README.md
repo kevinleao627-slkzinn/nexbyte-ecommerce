@@ -230,13 +230,6 @@ Estilo *Dark Tech*, com as fontes Sora e Inter.
 | Texto principal | `#F5F7F5` |
 | Texto secundário | `#A7B4AA` |
 
-## Documentação
-
-- [Plano de desenvolvimento](docs/PLANO_DE_DESENVOLVIMENTO.md)
-- [Requisitos](docs/requirements/REQUIREMENTS.md)
-- [Regras de negócio](docs/requirements/BUSINESS_RULES.md)
-- Arquitetura, modelo de dados, contratos da API e design system serão adicionados em `docs/` conforme o projeto avançar.
-
 ## Roadmap
 
 O desenvolvimento segue **fatias verticais**: cada etapa entrega migration, API, tela e testes.
