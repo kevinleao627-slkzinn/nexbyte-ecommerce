@@ -16,31 +16,41 @@ export default function Header() {
 
   return (
     <header className="border-b border-line">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4">
-        <Link to="/" className="flex items-center gap-3 font-title text-2xl font-bold">
-          <span className="grid size-10 place-items-center rounded-lg bg-primary text-base text-background">NB</span>
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-8 gap-y-3 px-4 py-4">
+        <Link to="/" className="flex shrink-0 items-center gap-2 font-title text-xl font-bold tracking-wide">
+          <img src="/logo/Monograma NB Geométrico em Preto e Branco.png" alt="" className="-ml-3 size-10 mix-blend-screen" />
           NEXBYTE
         </Link>
 
-        <nav className="flex gap-7 text-sm font-medium text-muted">
+        <nav className="flex gap-7 text-sm font-medium text-muted lg:ml-12">
           <Link to="/produtos" className="hover:text-foreground">Produtos</Link>
           <Link to="/categorias/hardware" className="hover:text-foreground">Hardware</Link>
           <Link to="/categorias/perifericos" className="hover:text-foreground">Periféricos</Link>
           <Link to="/ofertas" className="text-primary">Ofertas</Link>
         </nav>
 
-        <form onSubmit={handleSearch} className="flex w-full items-center gap-3 rounded-lg border border-line bg-surface/50 px-4 py-2.5 lg:w-72">
+        <form
+          onSubmit={handleSearch}
+          className="order-last flex w-full items-center gap-3 rounded-lg border border-line bg-surface/50 px-4 py-2.5 lg:order-0 lg:w-auto lg:max-w-sm lg:flex-1"
+        >
           <Search className="size-4 text-muted" />
-          <input name="busca" aria-label="Buscar produtos" placeholder="Buscar produtos..." className="w-full bg-transparent text-sm outline-none" />
+          <input
+            name="busca"
+            aria-label="Buscar produtos"
+            placeholder="Buscar produtos..."
+            className="w-full bg-transparent text-sm outline-none"
+          />
         </form>
 
-        <div className="flex gap-6 text-sm font-medium">
+        <div className="ml-auto flex gap-6 text-sm font-medium">
           <Link to="/login" className="flex items-center gap-2">
             <User className="size-5" /> Conta
           </Link>
           <Link to="/carrinho" className="flex items-center gap-2">
             <ShoppingBag className="size-5" /> Carrinho
-            <span className="grid size-5 place-items-center rounded-full bg-primary text-xs font-bold text-background">{count}</span>
+            <span className="grid size-5 place-items-center rounded-full bg-primary text-xs font-bold text-background">
+              {count}
+            </span>
           </Link>
         </div>
       </div>
