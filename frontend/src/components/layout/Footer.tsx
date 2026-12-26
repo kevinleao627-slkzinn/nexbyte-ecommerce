@@ -26,7 +26,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
         <div>
           <Link to="/" className="flex items-center gap-2 font-title text-xl font-bold tracking-wide">
-            <img src="/logo/logo-nb.svg" alt="" className="-ml-3 size-12 mix-blend-screen" />
+            <img src="/logo/Monograma NB Geométrico em Preto e Branco(1).png" alt="" className="-ml-3 size-12 mix-blend-screen" />
             NEXBYTE
           </Link>
           <p className="mt-3 text-muted">Tecnologia que conecta você ao futuro.</p>
