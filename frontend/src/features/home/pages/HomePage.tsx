@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import ProductCard from '../../../components/product/ProductCard'
 import { products } from '../../products/mocks'
+import OfferBanner from '../components/OfferBanner'
 
 const categories = [
   { slug: 'placas-de-video', name: 'Placas de vídeo', image: '/images/categories/Categ-Placa.jpeg' },
@@ -15,6 +16,7 @@ const categories = [
 export default function HomePage() {
   return (
     <>
+      <OfferBanner />
       <section className="mt-2 grid overflow-hidden rounded-2xl border border-line bg-[#101914] lg:grid-cols-[540fr_738fr]">
         <div className="flex flex-col items-start justify-center p-8 lg:p-12">
           <span className="flex items-center gap-2 rounded-md bg-primary/10 px-3 py-1.5 text-xs font-bold">
@@ -38,7 +40,7 @@ export default function HomePage() {
       </section>
 
       <section className="mt-14">
-        <p className="font-mono text-xs tracking-widest text-primary">// 01 — CATEGORIAS</p>
+        <p className="font-mono text-xs tracking-widest text-primary">// CATEGORIAS</p>
         <h2 className="mt-2 font-title text-3xl font-bold">Monte seu setup</h2>
 
         <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -68,7 +70,7 @@ export default function HomePage() {
       <section className="mt-14">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="font-mono text-xs tracking-widest text-primary">// 02 — DESTAQUES</p>
+            <p className="font-mono text-xs tracking-widest text-primary">// DESTAQUES</p>
             <h2 className="mt-2 font-title text-3xl font-bold">Escolhas NEXBYTE</h2>
           </div>
           <Link to="/produtos" className="flex items-center gap-2 text-sm font-semibold text-primary">
