@@ -9,4 +9,5 @@ export type Product = {
   specs: string[]
   description: string
   image?: string
+  stock: number
 }

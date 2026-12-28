@@ -22,6 +22,11 @@ export default function ProductCard({ product }: { product: Product }) {
             -{discount}%
           </span>
         )}
+        {product.stock === 0 && (
+          <span className="absolute bottom-3 left-3 bg-background px-2 py-1 font-mono text-xs text-muted">
+            ESGOTADO
+          </span>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col p-4">
