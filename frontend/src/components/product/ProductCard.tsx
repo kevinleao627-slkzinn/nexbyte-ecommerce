@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import type { Product } from '../../types/product'
+import { ArrowRight } from 'lucide-react'
 
 const currency = new Intl.NumberFormat('pt-BR', {
   style: 'currency',
@@ -55,6 +56,15 @@ export default function ProductCard({ product }: { product: Product }) {
             {currency.format(product.price)}
           </p>
         </div>
+
+        <Link
+          to={`/produtos/${product.slug}`}
+          aria-label={`Ver ${product.name}`}
+          className="group/btn notch mt-4 flex items-center justify-between bg-background px-4 py-3 font-mono text-sm transition-colors hover:bg-primary hover:text-background"
+        >
+          Ver produto
+          <ArrowRight className="size-4 transition-transform group-hover/btn:translate-x-1" />
+        </Link>
       </div>
     </article>
   )
