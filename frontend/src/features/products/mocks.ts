@@ -9,6 +9,15 @@ export const products: Product[] = [
     specs: ['12GB', 'GDDR6', 'Dual Fan'],
     description: 'Placa de vídeo com duas ventoinhas para jogos em alta performance.',
     image: '/images/products/Placa de Vídeo(NB-GPU-0001).jpeg',
+    overviewTitle: 'Desempenho para jogos exigentes',
+    overview: 'Placa de vídeo com duas ventoinhas, 12 GB de memória e refrigeração silenciosa. Entrega fluidez em jogos de alta resolução e potência para criação de conteúdo.',
+    specTable: [
+      { label: 'Memória', value: '12 GB GDDR6' },
+      { label: 'Interface', value: 'PCIe 4.0 ×16' },
+      { label: 'Refrigeração', value: '2 ventoinhas' },
+      { label: 'Saídas de vídeo', value: '3× DisplayPort · 1× HDMI' },
+      { label: 'Consumo (TGP)', value: '200 W' },
+    ],
   },
   {
     id: 2, slug: 'teclado-mecanico', sku: 'NB-KEY-0002', name: 'Teclado Mecânico 60%',
@@ -16,6 +25,14 @@ export const products: Product[] = [
     specs: ['60%', 'Switch Red', 'RGB'],
     description: 'Teclado mecânico compacto com iluminação.',
     image: '/images/products/Teclado Mecânico.jpeg',
+    overviewTitle: 'Compacto, preciso e iluminado',
+    overview: 'Teclado mecânico no formato 60% que libera espaço na mesa sem abrir mão da resposta rápida dos switches e da iluminação RGB.',
+    specTable: [
+      { label: 'Formato', value: '60% (61 teclas)' },
+      { label: 'Switch', value: 'Red (linear)' },
+      { label: 'Iluminação', value: 'RGB' },
+      { label: 'Conexão', value: 'USB-C' },
+    ],
   },
   {
     id: 3, slug: 'ssd-nvme-1tb', sku: 'NB-SSD-0003', name: 'SSD NVMe 1TB',
@@ -23,6 +40,15 @@ export const products: Product[] = [
     specs: ['1TB', 'NVMe', 'M.2'],
     description: 'SSD NVMe de alta velocidade para o seu setup.',
     image: '/images/products/Nvme SSD module.jpeg',
+    overviewTitle: 'Velocidade para o sistema e os jogos',
+    overview: 'SSD NVMe de 1 TB que reduz o tempo de boot e de carregamento de jogos e programas, ocupando apenas um slot M.2.',
+    specTable: [
+      { label: 'Capacidade', value: '1 TB' },
+      { label: 'Interface', value: 'NVMe PCIe 4.0 ×4' },
+      { label: 'Formato', value: 'M.2 2280' },
+      { label: 'Leitura sequencial', value: 'até 5.000 MB/s' },
+      { label: 'Gravação sequencial', value: 'até 4.000 MB/s' },
+    ],
   },
   {
     id: 4, slug: 'headset-gamer', sku: 'NB-AUD-0004', name: 'Headset Gamer Sem Fio',
@@ -30,6 +56,15 @@ export const products: Product[] = [
     specs: ['Wireless', 'Microfone', '7.1'],
     description: 'Headset sem fio com microfone e som surround.',
     image: '/images/products/Headset.jpeg',
+    overviewTitle: 'Som envolvente, sem cabos',
+    overview: 'Headset sem fio com som surround 7.1 virtual e microfone removível. Bateria para longas sessões de jogo e conforto nas almofadas.',
+    specTable: [
+      { label: 'Conexão', value: 'Sem fio 2,4 GHz' },
+      { label: 'Áudio', value: 'Surround 7.1 virtual' },
+      { label: 'Microfone', value: 'Removível' },
+      { label: 'Bateria', value: 'até 30 h' },
+      { label: 'Peso', value: '290 g' },
+    ],
   },
 
   // Produtos
@@ -39,6 +74,15 @@ export const products: Product[] = [
     specs: ['58g', '26000 DPI', 'Wireless'],
     description: 'Mouse leve e preciso, com conexão sem fio.',
     image: '/images/products/Mouse gamer leve.jpeg',
+    overviewTitle: 'Leve para mirar melhor',
+    overview: 'Mouse de apenas 58 g, com sensor de alta precisão e conexão sem fio. Ideal para jogos de tiro e longas sessões sem cansar a mão.',
+    specTable: [
+      { label: 'Peso', value: '58 g' },
+      { label: 'Sensor', value: 'Óptico, 26.000 DPI' },
+      { label: 'Conexão', value: 'Sem fio 2,4 GHz' },
+      { label: 'Bateria', value: 'até 70 h' },
+      { label: 'Botões', value: '6' },
+    ],
   },
   {
     id: 6, slug: 'monitor-gamer-27', sku: 'NB-MON-0006', name: 'Monitor Gamer 27"',
@@ -46,15 +90,35 @@ export const products: Product[] = [
     specs: ['27"', '165Hz', 'QHD'],
     description: 'Monitor QHD de 165Hz para jogos e produtividade.',
     image: '/images/products/Monitor gamer.jpeg',
-  
+    overviewTitle: 'Nitidez QHD com movimento fluido',
+    overview: 'Monitor de 27 polegadas com resolução QHD e 165 Hz. Mais detalhes na imagem e mais fluidez nos jogos, além de espaço de sobra para trabalhar.',
+    specTable: [
+      { label: 'Tamanho', value: '27"' },
+      { label: 'Resolução', value: '2560×1440 (QHD)' },
+      { label: 'Taxa de atualização', value: '165 Hz' },
+      { label: 'Painel', value: 'IPS' },
+      { label: 'Tempo de resposta', value: '1 ms' },
+      { label: 'Conexões', value: '2× HDMI · 1× DisplayPort' },
+    ],
   },
-    // Hardware
+
+  // Hardware
   {
     id: 7, slug: 'processador-8-nucleos', sku: 'NB-CPU-0007', name: 'Processador 8 Núcleos',
     category: 'Hardware', price: 1299.9, oldPrice: 1499.9, stock: 10,
     specs: ['8 núcleos', '16 threads', 'AM5'],
     description: 'Processador de 8 núcleos para jogos e multitarefa pesada.',
     image: '/images/products/Processador 8 nucleos.jpeg',
+    overviewTitle: 'Força para jogar e produzir',
+    overview: 'Processador de 8 núcleos e 16 threads para jogos, edição e várias tarefas ao mesmo tempo, na plataforma AM5 com memória DDR5.',
+    specTable: [
+      { label: 'Núcleos / threads', value: '8 / 16' },
+      { label: 'Soquete', value: 'AM5' },
+      { label: 'Frequência máxima', value: 'até 5,0 GHz' },
+      { label: 'Cache', value: '32 MB' },
+      { label: 'TDP', value: '105 W' },
+      { label: 'Memória compatível', value: 'DDR5' },
+    ],
   },
   {
     id: 8, slug: 'memoria-ddr5-32gb', sku: 'NB-RAM-0008', name: 'Memória DDR5 32GB (2x16GB)',
@@ -62,6 +126,16 @@ export const products: Product[] = [
     specs: ['32GB', 'DDR5', '6000MHz'],
     description: 'Kit de memória DDR5 em dual channel com alto desempenho.',
     image: '/images/products/Memoria Ddr5.jpeg',
+    overviewTitle: 'Memória rápida em dual channel',
+    overview: 'Kit com dois módulos de 16 GB DDR5 a 6000 MHz. Mais agilidade para jogos, edição e várias janelas abertas ao mesmo tempo.',
+    specTable: [
+      { label: 'Capacidade', value: '32 GB (2×16 GB)' },
+      { label: 'Tipo', value: 'DDR5' },
+      { label: 'Frequência', value: '6000 MHz' },
+      { label: 'Latência', value: 'CL30' },
+      { label: 'Tensão', value: '1,35 V' },
+      { label: 'Perfil de overclock', value: 'XMP / EXPO' },
+    ],
   },
   {
     id: 9, slug: 'placa-mae-atx-wifi', sku: 'NB-MOB-0009', name: 'Placa-Mãe ATX Wi-Fi',
@@ -69,6 +143,16 @@ export const products: Product[] = [
     specs: ['ATX', 'DDR5', 'Wi-Fi'],
     description: 'Placa-mãe ATX com Wi-Fi integrado e slots M.2.',
     image: '/images/products/Placa mãe atx wifi.jpeg',
+    overviewTitle: 'Base completa para o seu PC',
+    overview: 'Placa-mãe ATX com Wi-Fi integrado, suporte a memória DDR5 e múltiplos slots M.2 para SSDs NVMe. Espaço para crescer em futuros upgrades.',
+    specTable: [
+      { label: 'Formato', value: 'ATX' },
+      { label: 'Soquete', value: 'AM5' },
+      { label: 'Memória', value: 'DDR5, até 128 GB (4 slots)' },
+      { label: 'Armazenamento', value: '3× M.2 NVMe' },
+      { label: 'Rede sem fio', value: 'Wi-Fi 6E · Bluetooth 5.3' },
+      { label: 'Slot de vídeo', value: '1× PCIe 5.0 ×16' },
+    ],
   },
   {
     id: 10, slug: 'fonte-750w-gold', sku: 'NB-PSU-0010', name: 'Fonte 750W 80 Plus Gold',
@@ -76,6 +160,16 @@ export const products: Product[] = [
     specs: ['750W', '80 Plus Gold', 'Modular'],
     description: 'Fonte modular com alta eficiência energética.',
     image: '/images/products/Fonte.jpeg',
+    overviewTitle: 'Energia estável e eficiente',
+    overview: 'Fonte totalmente modular de 750 W com certificação 80 Plus Gold. Menos cabos dentro do gabinete, mais eficiência e proteção para os componentes.',
+    specTable: [
+      { label: 'Potência', value: '750 W' },
+      { label: 'Certificação', value: '80 Plus Gold' },
+      { label: 'Modularidade', value: 'Totalmente modular' },
+      { label: 'Ventoinha', value: '135 mm' },
+      { label: 'Proteções', value: 'OVP · OCP · SCP' },
+      { label: 'Conectores de vídeo', value: '2× PCIe 8 pinos' },
+    ],
   },
   {
     id: 11, slug: 'water-cooler-240mm', sku: 'NB-COO-0011', name: 'Water Cooler 240mm ARGB',
@@ -83,6 +177,15 @@ export const products: Product[] = [
     specs: ['240mm', 'ARGB', 'AM5/LGA1700'],
     description: 'Refrigeração líquida com iluminação ARGB.',
     image: '/images/products/Water Cooler.jpeg',
+    overviewTitle: 'Temperatura baixa, visual limpo',
+    overview: 'Refrigeração líquida de 240 mm com duas ventoinhas ARGB. Mantém o processador frio em tarefas pesadas e dá um toque de cor ao gabinete.',
+    specTable: [
+      { label: 'Radiador', value: '240 mm' },
+      { label: 'Ventoinhas', value: '2× 120 mm ARGB' },
+      { label: 'Compatibilidade', value: 'AM5 · LGA1700' },
+      { label: 'Mangueiras', value: 'Trançadas' },
+      { label: 'Dissipação suportada', value: 'até 250 W' },
+    ],
   },
   {
     id: 12, slug: 'gabinete-mid-tower-vidro', sku: 'NB-CAS-0012', name: 'Gabinete Mid Tower Vidro',
@@ -90,6 +193,16 @@ export const products: Product[] = [
     specs: ['Mid Tower', 'Vidro temperado', '4 fans'],
     description: 'Gabinete com painel de vidro e quatro ventoinhas incluídas.',
     image: '/images/products/Gabinete.jpeg',
+    overviewTitle: 'Mostre o que tem dentro',
+    overview: 'Gabinete mid tower com painel lateral de vidro temperado e quatro ventoinhas já instaladas, para uma boa circulação de ar desde a primeira montagem.',
+    specTable: [
+      { label: 'Formato', value: 'Mid Tower' },
+      { label: 'Painel lateral', value: 'Vidro temperado' },
+      { label: 'Ventoinhas', value: '4 incluídas' },
+      { label: 'Placas-mãe', value: 'ATX · Micro-ATX · Mini-ITX' },
+      { label: 'Comprimento máx. da GPU', value: '380 mm' },
+      { label: 'Portas frontais', value: '2× USB 3.0 · 1× USB-C' },
+    ],
   },
 
   // Placas de vídeo
@@ -99,6 +212,15 @@ export const products: Product[] = [
     specs: ['8GB', 'GDDR6', 'Dual Fan'],
     description: 'Placa de vídeo para jogar em Full HD e QHD com folga.',
     image: '/images/products/Placa de video 8g.jpeg',
+    overviewTitle: 'Ótimo custo-benefício para jogar',
+    overview: 'Placa de vídeo de 8 GB com duas ventoinhas, pensada para rodar os jogos atuais em Full HD e QHD com bom desempenho e consumo equilibrado.',
+    specTable: [
+      { label: 'Memória', value: '8 GB GDDR6' },
+      { label: 'Interface', value: 'PCIe 4.0 ×16' },
+      { label: 'Refrigeração', value: '2 ventoinhas' },
+      { label: 'Saídas de vídeo', value: '3× DisplayPort · 1× HDMI' },
+      { label: 'Consumo (TGP)', value: '160 W' },
+    ],
   },
   {
     id: 14, slug: 'placa-de-video-16gb', sku: 'NB-GPU-0014', name: 'Placa de Vídeo 16GB',
@@ -106,6 +228,16 @@ export const products: Product[] = [
     specs: ['16GB', 'GDDR7', 'Triple Fan'],
     description: 'Placa de vídeo de alto desempenho para 4K e criação de conteúdo.',
     image: '/images/products/Placa de video 16g.jpeg',
+    overviewTitle: 'Potência máxima em 4K',
+    overview: 'Placa de vídeo de topo com 16 GB de memória GDDR7 e três ventoinhas. Feita para jogos em 4K, renderização e criação de conteúdo.',
+    specTable: [
+      { label: 'Memória', value: '16 GB GDDR7' },
+      { label: 'Interface', value: 'PCIe 5.0 ×16' },
+      { label: 'Refrigeração', value: '3 ventoinhas' },
+      { label: 'Saídas de vídeo', value: '3× DisplayPort · 1× HDMI' },
+      { label: 'Consumo (TGP)', value: '300 W' },
+      { label: 'Alimentação', value: '1× conector de 16 pinos' },
+    ],
   },
 
   // Periféricos
@@ -115,6 +247,15 @@ export const products: Product[] = [
     specs: ['90x40cm', 'Antiderrapante', 'Costurado'],
     description: 'Mousepad grande que cobre mouse e teclado.',
     image: '/images/products/Mousepad.jpeg',
+    overviewTitle: 'Espaço de sobra para a mesa toda',
+    overview: 'Mousepad extra grande que acomoda mouse e teclado. Superfície lisa para deslizar bem, base antiderrapante e bordas costuradas que não desfiam.',
+    specTable: [
+      { label: 'Dimensões', value: '90 × 40 cm' },
+      { label: 'Espessura', value: '4 mm' },
+      { label: 'Superfície', value: 'Tecido de microfibra' },
+      { label: 'Base', value: 'Borracha antiderrapante' },
+      { label: 'Bordas', value: 'Costuradas' },
+    ],
   },
   {
     id: 16, slug: 'webcam-full-hd', sku: 'NB-CAM-0016', name: 'Webcam Full HD 60fps',
@@ -122,6 +263,16 @@ export const products: Product[] = [
     specs: ['1080p', '60fps', 'Microfone'],
     description: 'Webcam com microfone embutido para reuniões e transmissões.',
     image: '/images/products/WebCam.jpeg',
+    overviewTitle: 'Imagem nítida e fluida',
+    overview: 'Webcam Full HD com 60 fps e microfone embutido. Boa para reuniões, aulas e transmissões, com instalação plug and play.',
+    specTable: [
+      { label: 'Resolução', value: '1920×1080 (Full HD)' },
+      { label: 'Taxa de quadros', value: '60 fps' },
+      { label: 'Microfone', value: 'Embutido, com redução de ruído' },
+      { label: 'Campo de visão', value: '90°' },
+      { label: 'Foco', value: 'Automático' },
+      { label: 'Conexão', value: 'USB-A' },
+    ],
   },
   {
     id: 17, slug: 'teclado-tkl-hot-swap', sku: 'NB-KEY-0017', name: 'Teclado TKL Hot-Swap',
@@ -129,6 +280,15 @@ export const products: Product[] = [
     specs: ['TKL', 'Switch Brown', 'Hot-swap'],
     description: 'Teclado sem numérico com troca de switches sem solda.',
     image: '/images/products/Teclado tkl.jpeg',
+    overviewTitle: 'Troque os switches quando quiser',
+    overview: 'Teclado TKL sem o bloco numérico, com switches Brown de resposta tátil e sistema hot-swap para trocá-los sem usar solda.',
+    specTable: [
+      { label: 'Formato', value: 'TKL (87 teclas)' },
+      { label: 'Switch', value: 'Brown (tátil)' },
+      { label: 'Hot-swap', value: 'Compatível com 3 e 5 pinos' },
+      { label: 'Iluminação', value: 'LED' },
+      { label: 'Conexão', value: 'USB-C destacável' },
+    ],
   },
 
   // Armazenamento
@@ -138,6 +298,16 @@ export const products: Product[] = [
     specs: ['2TB', 'NVMe Gen4', 'M.2'],
     description: 'SSD NVMe Gen4 de alta capacidade e velocidade.',
     image: '/images/products/ssd nvme 2tb.jpeg',
+    overviewTitle: 'Espaço e velocidade de sobra',
+    overview: 'SSD NVMe Gen4 de 2 TB com dissipador, para biblioteca de jogos grande, projetos pesados e transferência rápida de arquivos.',
+    specTable: [
+      { label: 'Capacidade', value: '2 TB' },
+      { label: 'Interface', value: 'NVMe PCIe 4.0 ×4' },
+      { label: 'Formato', value: 'M.2 2280' },
+      { label: 'Leitura sequencial', value: 'até 7.000 MB/s' },
+      { label: 'Gravação sequencial', value: 'até 6.500 MB/s' },
+      { label: 'Durabilidade (TBW)', value: '1.200 TB' },
+    ],
   },
   {
     id: 19, slug: 'ssd-sata-480gb', sku: 'NB-SSD-0019', name: 'SSD SATA 480GB',
@@ -145,6 +315,15 @@ export const products: Product[] = [
     specs: ['480GB', 'SATA III', '2.5"'],
     description: 'SSD SATA para dar uma segunda vida a computadores mais antigos.',
     image: '/images/products/ssd sata 480gb.jpeg',
+    overviewTitle: 'Um upgrade simples e barato',
+    overview: 'SSD SATA de 480 GB que deixa o computador mais rápido na inicialização e na abertura de programas. Uma troca fácil para máquinas mais antigas.',
+    specTable: [
+      { label: 'Capacidade', value: '480 GB' },
+      { label: 'Interface', value: 'SATA III (6 Gb/s)' },
+      { label: 'Formato', value: '2,5" (7 mm)' },
+      { label: 'Leitura sequencial', value: 'até 550 MB/s' },
+      { label: 'Gravação sequencial', value: 'até 500 MB/s' },
+    ],
   },
   {
     id: 20, slug: 'hd-externo-2tb', sku: 'NB-HDD-0020', name: 'HD Externo 2TB',
@@ -152,6 +331,16 @@ export const products: Product[] = [
     specs: ['2TB', 'USB 3.0', 'Portátil'],
     description: 'HD externo portátil para backups e arquivos grandes.',
     image: '/images/products/hd externo 2tb.jpeg',
+    overviewTitle: 'Seus arquivos sempre com você',
+    overview: 'HD externo portátil de 2 TB, ideal para backups, fotos, vídeos e documentos. Conecta por USB 3.0, sem precisar de fonte externa.',
+    specTable: [
+      { label: 'Capacidade', value: '2 TB' },
+      { label: 'Tipo', value: 'HDD 5400 RPM' },
+      { label: 'Interface', value: 'USB 3.0' },
+      { label: 'Formato', value: 'Portátil 2,5"' },
+      { label: 'Compatibilidade', value: 'Windows · macOS · Linux' },
+      { label: 'Cabo', value: 'USB 3.0 incluso' },
+    ],
   },
 
   // Áudio
@@ -161,6 +350,16 @@ export const products: Product[] = [
     specs: ['Over-ear', 'P2', 'Microfone'],
     description: 'Fone confortável com microfone, plug and play.',
     image: '/images/products/Fone over com fio.jpeg',
+    overviewTitle: 'Conforto para o dia todo',
+    overview: 'Fone over-ear com fio e microfone embutido. Almofadas macias, som claro e conexão P2 que funciona em PCs, consoles e celulares, sem instalar nada.',
+    specTable: [
+      { label: 'Tipo', value: 'Over-ear fechado' },
+      { label: 'Conexão', value: 'P2 3,5 mm' },
+      { label: 'Drivers', value: '50 mm' },
+      { label: 'Microfone', value: 'Embutido' },
+      { label: 'Cabo', value: '1,8 m' },
+      { label: 'Compatibilidade', value: 'PC · consoles · celulares' },
+    ],
   },
   {
     id: 22, slug: 'microfone-usb-condensador', sku: 'NB-MIC-0022', name: 'Microfone USB Condensador',
@@ -168,6 +367,16 @@ export const products: Product[] = [
     specs: ['USB', 'Cardioide', 'Tripé'],
     description: 'Microfone para streaming, podcasts e chamadas.',
     image: '/images/products/Microfone usb.jpeg',
+    overviewTitle: 'Sua voz com clareza de estúdio',
+    overview: 'Microfone condensador USB com captação cardioide, que foca na sua voz e reduz o barulho do ambiente. Vem com tripé de mesa e não precisa de interface de áudio.',
+    specTable: [
+      { label: 'Tipo', value: 'Condensador' },
+      { label: 'Padrão de captação', value: 'Cardioide' },
+      { label: 'Conexão', value: 'USB (plug and play)' },
+      { label: 'Resolução de áudio', value: '48 kHz / 16 bit' },
+      { label: 'Resposta de frequência', value: '20 Hz – 20 kHz' },
+      { label: 'Acessório', value: 'Tripé de mesa incluso' },
+    ],
   },
   {
     id: 23, slug: 'soundbar-gamer-rgb', sku: 'NB-SPK-0023', name: 'Soundbar Gamer RGB',
@@ -175,6 +384,15 @@ export const products: Product[] = [
     specs: ['2.0', 'Bluetooth', 'RGB'],
     description: 'Soundbar compacta com iluminação e conexão Bluetooth.',
     image: '/images/products/soundbar.jpeg',
+    overviewTitle: 'Som e luz na sua mesa',
+    overview: 'Soundbar compacta que melhora o som do computador e ainda ganha destaque com a iluminação RGB. Conecta por cabo P2 ou por Bluetooth.',
+    specTable: [
+      { label: 'Canais', value: '2.0' },
+      { label: 'Potência', value: '20 W RMS' },
+      { label: 'Conexão', value: 'Bluetooth 5.0 · P2' },
+      { label: 'Iluminação', value: 'RGB' },
+      { label: 'Alimentação', value: 'USB' },
+    ],
   },
 
   // Monitores
@@ -184,6 +402,16 @@ export const products: Product[] = [
     specs: ['24"', '144Hz', 'Full HD'],
     description: 'Monitor Full HD com taxa de atualização alta para jogos.',
     image: '/images/products/Monitor 144hz.jpeg',
+    overviewTitle: 'Fluidez para entrar no mundo dos 144 Hz',
+    overview: 'Monitor Full HD de 24 polegadas com taxa de atualização de 144 Hz. Movimento mais suave nos jogos competitivos e ótimo tamanho para mesas pequenas.',
+    specTable: [
+      { label: 'Tamanho', value: '24"' },
+      { label: 'Resolução', value: '1920×1080 (Full HD)' },
+      { label: 'Taxa de atualização', value: '144 Hz' },
+      { label: 'Painel', value: 'IPS' },
+      { label: 'Tempo de resposta', value: '1 ms' },
+      { label: 'Conexões', value: 'HDMI · DisplayPort' },
+    ],
   },
   {
     id: 25, slug: 'monitor-ultrawide-34', sku: 'NB-MON-0025', name: 'Monitor Ultrawide 34"',
@@ -191,6 +419,16 @@ export const products: Product[] = [
     specs: ['34"', 'Ultrawide', '165Hz'],
     description: 'Monitor ultrawide curvo para imersão e produtividade.',
     image: '/images/products/Monitor Ultrawide.jpeg',
+    overviewTitle: 'Campo de visão de cinema',
+    overview: 'Monitor ultrawide curvo de 34 polegadas com proporção 21:9. Mais imersão nos jogos e espaço para várias janelas lado a lado no trabalho.',
+    specTable: [
+      { label: 'Tamanho', value: '34" curvo' },
+      { label: 'Resolução', value: '3440×1440 (UWQHD)' },
+      { label: 'Proporção', value: '21:9' },
+      { label: 'Taxa de atualização', value: '165 Hz' },
+      { label: 'Painel', value: 'VA' },
+      { label: 'Curvatura', value: '1500R' },
+    ],
   },
   {
     id: 26, slug: 'monitor-32-4k', sku: 'NB-MON-0026', name: 'Monitor 32" 4K',
@@ -198,5 +436,15 @@ export const products: Product[] = [
     specs: ['32"', '4K', '60Hz'],
     description: 'Monitor 4K com ótima reprodução de cores para criação.',
     image: '/images/products/Monitor 4K.jpeg',
+    overviewTitle: 'Detalhe e cor para quem cria',
+    overview: 'Monitor 4K de 32 polegadas com painel IPS e boa cobertura de cores. Indicado para edição de fotos e vídeos, design e trabalho que exige precisão.',
+    specTable: [
+      { label: 'Tamanho', value: '32"' },
+      { label: 'Resolução', value: '3840×2160 (4K)' },
+      { label: 'Taxa de atualização', value: '60 Hz' },
+      { label: 'Painel', value: 'IPS' },
+      { label: 'Cobertura de cor', value: '99% sRGB' },
+      { label: 'Conexões', value: 'HDMI 2.0 · DisplayPort 1.4 · USB-C' },
+    ],
   },
 ]

@@ -1,3 +1,5 @@
+export type SpecRow = { label: string; value: string }
+
 export type Product = {
   id: number
   slug: string
@@ -10,4 +12,8 @@ export type Product = {
   description: string
   image?: string
   stock: number
+  images?: string[]
+  overviewTitle?: string
+  overview?: string
+  specTable?: SpecRow[]
 }
