@@ -6,10 +6,13 @@ const currency = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: '
 
 const sortOptions = [
   { value: 'relevancia', label: 'Ordenar: relevância' },
+  { value: 'maior-desconto', label: 'Maior desconto' },
   { value: 'menor-preco', label: 'Menor preço' },
   { value: 'maior-preco', label: 'Maior preço' },
   { value: 'nome', label: 'Nome (A–Z)' },
 ]
+
+const discountOf = (p: Product) => (p.oldPrice ? 1 - p.price / p.oldPrice : 0)
 
 type CheckRowProps = {
   label: string
@@ -40,12 +43,14 @@ type ProductCatalogProps = {
   items: Product[]
   showCategoryFilter?: boolean
   scope?: string
+  defaultSort?: string
 }
 
 export default function ProductCatalog({
   items,
   showCategoryFilter = false,
   scope,
+  defaultSort = 'relevancia',
 }: ProductCatalogProps) {
   const [params, setParams] = useSearchParams()
 
@@ -59,7 +64,7 @@ export default function ProductCatalog({
   const selected = showCategoryFilter ? params.getAll('categoria') : []
   const maxPrice = Number(params.get('preco_max')) || priceCeiling
   const onlyInStock = params.get('estoque') === '1'
-  const sort = params.get('ordem') ?? 'relevancia'
+  const sort = params.get('ordem') ?? defaultSort
 
   function update(change: (next: URLSearchParams) => void) {
     const next = new URLSearchParams(params)
@@ -86,11 +91,12 @@ export default function ProductCatalog({
     .filter((p) => !onlyInStock || p.stock > 0)
 
   const sorted = [...filtered].sort((a, b) => {
+    if (sort === 'maior-desconto') return discountOf(b) - discountOf(a)
     if (sort === 'menor-preco') return a.price - b.price
     if (sort === 'maior-preco') return b.price - a.price
     if (sort === 'nome') return a.name.localeCompare(b.name, 'pt-BR')
     return 0
-  })
+})
 
   const userFilters = [
     search && `busca="${search}"`,
