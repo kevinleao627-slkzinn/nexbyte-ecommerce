@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import type { Product } from '../../types/product'
+import { ArrowRight } from 'lucide-react'
 
 const currency = new Intl.NumberFormat('pt-BR', {
   style: 'currency',
@@ -20,6 +21,11 @@ export default function ProductCard({ product }: { product: Product }) {
         {discount > 0 && (
           <span className="absolute left-3 top-3 bg-primary px-2 py-1 font-mono text-xs font-bold text-background">
             -{discount}%
+          </span>
+        )}
+        {product.stock === 0 && (
+          <span className="absolute bottom-3 left-3 bg-background px-2 py-1 font-mono text-xs text-muted">
+            ESGOTADO
           </span>
         )}
       </div>
@@ -50,6 +56,15 @@ export default function ProductCard({ product }: { product: Product }) {
             {currency.format(product.price)}
           </p>
         </div>
+
+        <Link
+          to={`/produtos/${product.slug}`}
+          aria-label={`Ver ${product.name}`}
+          className="group/btn notch mt-4 flex items-center justify-between bg-background px-4 py-3 font-mono text-sm transition-colors hover:bg-primary hover:text-background"
+        >
+          Ver produto
+          <ArrowRight className="size-4 transition-transform group-hover/btn:translate-x-1" />
+        </Link>
       </div>
     </article>
   )

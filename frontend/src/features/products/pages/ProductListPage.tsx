@@ -1,19 +1,18 @@
-import ProductCard from '../../../components/product/ProductCard'
+import ProductCatalog from '../components/ProductCatalog'
 import { products } from '../mocks'
-import { useSearchParams } from 'react-router'
 
 export default function ProductListPage() {
-  const [params] = useSearchParams()
-  const term = (params.get('busca') ?? '').toLowerCase()
-  const filtered = products.filter((p) => p.name.toLowerCase().includes(term))
   return (
     <>
-      <h1 className="mb-4 text-3xl font-bold">Produtos</h1>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
-      </div>
+      <header>
+        <p className="font-mono text-xs tracking-widest text-primary">// CATÁLOGO</p>
+        <h1 className="mt-2 font-title text-4xl font-bold">Tudo para o seu setup.</h1>
+        <p className="mt-2 text-muted">
+          Hardware, periféricos e tecnologia para o seu próximo upgrade.
+        </p>
+      </header>
+
+      <ProductCatalog items={products} showCategoryFilter />
     </>
   )
 }
