@@ -30,7 +30,7 @@ export default function OfferBanner() {
       <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="font-mono text-xs tracking-widest text-primary">
-            // 03 — OFERTAS DA SEMANA
+            // OFERTAS DA SEMANA
           </p>
           <h2 className="mt-2 font-title text-3xl font-bold lg:text-4xl">
             Upgrade em promoção. Sem enrolação.
